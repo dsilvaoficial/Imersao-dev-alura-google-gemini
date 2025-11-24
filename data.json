@@ -1,0 +1,45 @@
+{
+  "Chatbots & Assistentes": [
+    { "name": "ChatGPT", "link": "https://chat.openai.com", "desc": "IA avançada para texto, respostas, programação e conversas." },
+    { "name": "Gemini", "link": "https://gemini.google.com", "desc": "Assistente IA do Google com ferramentas integradas." },
+    { "name": "Claude", "link": "https://claude.ai", "desc": "IA criada pela Anthropic com foco em segurança." }
+  ],
+  "IA de Imagem": [
+    { "name": "Leonardo AI", "link": "https://leonardo.ai", "desc": "Geração de imagens detalhadas com presets criativos." },
+    { "name": "Midjourney", "link": "https://www.midjourney.com", "desc": "IA poderosa para criar imagens artísticas e realistas." },
+    { "name": "DALL·E", "link": "https://openai.com/dall-e", "desc": "Gerador de imagens avançado da OpenAI." }
+  ],
+  "IA de Música": [
+    { "name": "Suno", "link": "https://suno.ai", "desc": "Gera músicas completas com voz e instrumentos." },
+    { "name": "Udio", "link": "https://udio.com", "desc": "IA profissional para criação de músicas." }
+  ],
+  "IA de Vídeo": [
+    { "name": "Runway", "link": "https://runwayml.com", "desc": "Geração e edição de vídeos por IA." },
+    { "name": "Pika Labs", "link": "https://pika.art", "desc": "IA para vídeos curtos e animações." }
+  ],
+  "IA de Voz": [
+    { "name": "ElevenLabs", "link": "https://elevenlabs.io", "desc": "Clonagem de voz realista e narrações." }
+  ],
+  "IA de Programação": [
+    { "name": "GitHub Copilot", "link": "https://github.com/features/copilot", "desc": "IA que ajuda a escrever código automaticamente." },
+    { "name": "Cursor AI", "link": "https://cursor.sh", "desc": "IDE inteligente com IA integrada." }
+  ],
+  "Pesquisa Inteligente": [
+    { "name": "Perplexity", "link": "https://perplexity.ai", "desc": "Busca inteligente com IA e referências." }
+  ],
+  "Design & Criatividade": [
+    { "name": "Canva AI", "link": "https://canva.com/ai", "desc": "Ferramentas inteligentes para design e criação." }
+  ],
+  "Marketing & Conteúdo": [
+    { "name": "Jasper AI", "link": "https://jasper.ai", "desc": "Geração de textos de marketing e anúncios." }
+  ],
+  "Produtividade": [
+    { "name": "Notion AI", "link": "https://notion.so", "desc": "IA integrada para organização e escrita." }
+  ],
+  "Negócios & Dados": [
+    { "name": "IBM Watson", "link": "https://www.ibm.com/watson", "desc": "IA corporativa para análise e automação." }
+  ],
+  "Modelagem 3D": [
+    { "name": "Luma AI", "link": "https://lumalabs.ai", "desc": "Geração de objetos 3D e vídeos realistas." }
+  ]
+}
